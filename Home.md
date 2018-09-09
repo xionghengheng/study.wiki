@@ -1,5 +1,5 @@
-# 国内优质github老铁
-
+# 优质干货github
+## 国内老铁
 - [云风](https://github.com/cloudwu) 风神 
 - [陈硕](https://github.com/chenshuo) 资深C++开发，著有muduo库
 - [轮子哥](https://github.com/vczh) 微软资深C++开发
@@ -16,8 +16,7 @@
 - [sofish](https://github.com/sofish) 资深JavaScript开发，饿了么
 - [BYVoid](https://github.com/BYVoid) 自由意志开发者
 
-# 企业优质老铁
-
+## 企业老铁
 - [Baidu](https://github.com/baidu) 百度
 - [Alibaba](https://github.com/alibaba) 阿里
 - [Tencent](https://github.com/Tencent) 腾讯
