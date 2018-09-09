@@ -5,7 +5,8 @@
 - [陈硕](https://github.com/chenshuo) 资深C++开发，著有muduo库
 - [laruence](https://github.com/laruence) 资深PHP开发，国内PHP布道师
 - [无闻](https://github.com/Unknwon) Golang传播者
-- [BYVoid](https://github.com/Unknwon) 
+- [sofish](https://github.com/sofish) 资深JavaScript开发，饿了么
+- [BYVoid](https://github.com/BYVoid) 自由意志开发者
 
 
 
