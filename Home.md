@@ -25,8 +25,15 @@
 - [Microsoft](https://github.com/Microsoft) 微软
 - [Facebook](https://github.com/facebook) 脸书
 
-## 性能优化
+## 性能&架构优化
 - [性能优化合集](https://github.com/skyming/iOS-Performance-Optimization) 客户端性能优化
+- [Android架构合集](https://github.com/CameloeAnthony/AndroidArchitectureCollection) 客户端架构优化
+
+
+## 面试相关
+- [中山大学郑永川面试题集](https://github.com/CyC2018/CS-Notes) 面试题集
+- [系统设计大全](https://github.com/donnemartin/system-design-primer/blob/master/README-zh-Hans.md) 系统设计
+
 
 
 
