@@ -32,7 +32,13 @@
 
 ## 面试相关
 - [中山大学郑永川面试题集](https://github.com/CyC2018/CS-Notes) 面试题集
+- [July面试题集](https://github.com/julycoding/The-Art-Of-Programming-By-July) 面试题集
+- [C++后端开发面试](https://github.com/chankeh/cpp-backend-reference/blob/master/back-end.md) 面试题集
+- [后端开发面试](https://github.com/monklof/Back-End-Developer-Interview-Questions) 面试题集
+- [Java面试题目](https://github.com/Snailclimb/JavaGuide) 面试题集
+- [IOS面试题目](https://github.com/ChenYilong/iOSInterviewQuestions) 面试题集
 - [系统设计大全](https://github.com/donnemartin/system-design-primer/blob/master/README-zh-Hans.md) 系统设计
+- [经典计算机书籍收录](https://github.com/jobbole/awesome-programming-books) 书籍清单
 
 
 
