@@ -24,7 +24,11 @@
 - [Google](https://github.com/google) 谷歌
 - [Microsoft](https://github.com/Microsoft) 微软
 - [Facebook](https://github.com/facebook) 脸书
-- [dianpin](https://github.com/dianping) 脸书
+- [Netease](https://github.com/netease) 网易
+- [dianping](https://github.com/dianping) 大众点评
+- [douban](https://github.com/douban) 豆瓣
+
+
 
 
 ## 性能&架构优化
