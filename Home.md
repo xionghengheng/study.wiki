@@ -25,6 +25,7 @@
 - [Microsoft](https://github.com/Microsoft) 微软
 - [Facebook](https://github.com/facebook) 脸书
 - [Netease](https://github.com/netease) 网易
+- [meituan](https://github.com/Meituan-Dianping) 美团点评
 - [dianping](https://github.com/dianping) 大众点评
 - [douban](https://github.com/douban) 豆瓣
 
